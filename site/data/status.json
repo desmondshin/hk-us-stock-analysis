@@ -1,12 +1,12 @@
 {
 "ok": true,
-"run_at_utc": "2026-12-30 16:29 UTC",
-"run_at_hkt": "2026-12-31 00:29 HKT",
-"data_cutoff_hk": "2026-12-29",
-"data_cutoff_us": "2026-12-30",
-"scanned": 610,
+"run_at_utc": "2026-12-31 01:33 UTC",
+"run_at_hkt": "2026-12-31 09:33 HKT",
+"data_cutoff_hk": "2026-12-30",
+"data_cutoff_us": "2026-12-29",
+"scanned": 611,
 "universe": 629,
-"fetched": 626,
+"fetched": 627,
 "message": "",
-"checked_at_utc": "2026-12-30 16:29 UTC"
+"checked_at_utc": "2026-12-31 01:33 UTC"
 }
