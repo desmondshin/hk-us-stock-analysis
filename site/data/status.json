@@ -1,12 +1,12 @@
 {
 "ok": true,
-"run_at_utc": "2027-01-01 16:55 UTC",
-"run_at_hkt": "2027-01-02 00:55 HKT",
+"run_at_utc": "2027-01-02 01:52 UTC",
+"run_at_hkt": "2027-01-02 09:52 HKT",
 "data_cutoff_hk": null,
 "data_cutoff_us": "2026-12-31",
 "scanned": 511,
 "universe": 629,
-"fetched": 627,
+"fetched": 628,
 "message": "",
-"checked_at_utc": "2027-01-01 16:55 UTC"
+"checked_at_utc": "2027-01-02 01:52 UTC"
 }
